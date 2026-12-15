@@ -24,10 +24,9 @@ Machine-learning pipeline that diagnoses eight induction-motor states (healthy +
 
 ## Dataset
 The data is **not included** in this repository. Download it from the original source:
+https://data.mendeley.com/datasets/msxs4vj48g/2
 
-M. Sehri and P. Dumond, "University of Ottawa constant and variable speed electric motor vibration and acoustic fault signature dataset," *Data in Brief*, vol. 53, 2024, doi: 10.1016/j.dib.2024.110144.
-
-Put the files in `[your data folder name]` next to the notebook, or change `DATA_DIR` in the first code cell.
+Put the files in `[Data/CSV_Data_Files]` next to the notebook, or change `DATA_DIR` in the first code cell.
 
 ## How to run
 ```bash
